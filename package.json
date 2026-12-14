@@ -1,0 +1,21 @@
+{
+  "name": "opencode-wallpaper",
+  "version": "0.1.0",
+  "description": "Wallpaper Engine wallpapers (video, WebGL scenes, images) behind the OpenCode Desktop interface, with frosted glass panels.",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "plugin",
+    "wallpaper-engine",
+    "wallpaper",
+    "glass"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.cjs"
+  }
+}
